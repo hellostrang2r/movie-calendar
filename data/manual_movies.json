@@ -244,7 +244,8 @@
     "director": "드니 빌뇌브",
     "isReRelease": true,
     "overview": "",
-    "status": "saved"
+    "status": "saved",
+    "posterUrl": "https://blogs.colum.edu/theatre/files/2024/03/dune-1.jpg"
   },
   {
     "movieCd": "manual_20261202_insidellewyn",
@@ -325,7 +326,8 @@
     "director": "하마구치 류스케",
     "isReRelease": false,
     "overview": "",
-    "status": "saved"
+    "status": "saved",
+    "posterUrl": "https://image.cine21.com/cine21/poster/2022/0331/27974_62450b16c1520.jpg"
   },
   {
     "movieCd": "manual_20261209_picnicathangingrock",
@@ -336,7 +338,8 @@
     "director": "피터 위어",
     "isReRelease": true,
     "overview": "",
-    "status": "saved"
+    "status": "saved",
+    "posterUrl": "https://www.filmtv.it/imgbank/GALLERYXL/R202501/ftv45-67989d2b4bc84-PICNIC-AD-HANGING-ROCK-POSTER-WEB-scaled.jpg"
   },
   {
     "movieCd": "manual_20261209_janeausten",
@@ -370,7 +373,8 @@
     "director": "빔 벤더스",
     "isReRelease": true,
     "overview": "",
-    "status": "saved"
+    "status": "saved",
+    "posterUrl": "https://cartelesmix.es/images/CartelesC/cielosobreberlin8706.jpg"
   },
   {
     "movieCd": "manual_20261209_bluegiant",
@@ -405,7 +409,8 @@
     "director": "타마르 반 덴 도프",
     "isReRelease": true,
     "overview": "",
-    "status": "saved"
+    "status": "saved",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQzMDAyNTUyN15BMl5BanBnXkFtZTcwODU2NTE0MQ%40%40._V1_FMjpg_UX1000_.jpg"
   },
   {
     "movieCd": "manual_20261209_evenifthislove",
@@ -416,7 +421,8 @@
     "director": "미키 타카히로",
     "isReRelease": true,
     "overview": "",
-    "status": "saved"
+    "status": "saved",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZmU3ZTk2OTktM2YyMi00YzI1LThlNTQtMTg3M2Y4OGM1ZjFlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
   },
   {
     "movieCd": "20262701",
