@@ -1,0 +1,38 @@
+name: Self Movie Update
+run-name: Self Movie Update
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/manual_movies.json'
+      - 'data/movies.json'
+      - 'data/held_movies.json'
+      - 'data/excluded_movie_ids.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    if: ${{ github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Self Movie Update:') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Validate movie data
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from datetime import date
+          for path in (Path('data/manual_movies.json'), Path('data/movies.json')):
+              rows = json.loads(path.read_text(encoding='utf-8'))
+              assert isinstance(rows, list), path
+              for row in rows:
+                  assert isinstance(row['movieCd'], str) and row['movieCd'], path
+                  assert isinstance(row['movieNm'], str) and row['movieNm'], path
+                  date.fromisoformat(row['openDt'])
+              print(f'{path}: {len(rows)} movie records validated')
+          PY
