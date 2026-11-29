@@ -176,5 +176,16 @@
     "overview": "우연히 영화 촬영장에 난입한 미니언들이 세계적인 무비스타로 거듭나며 벌어지는 이야기",
     "status": "saved",
     "posterUrl": "https://image.tmdb.org/t/p/w500/8uvgppq5obV06X9X8SogQiU79Kd.jpg"
+  },
+  {
+    "movieCd": "manual_20261216_avengersdoomsday",
+    "movieNm": "어벤져스: 둠스데이",
+    "openDt": "2026-12-16",
+    "genreNm": "액션,모험,SF",
+    "nationAlt": "미국",
+    "director": "안소니 루소,조 루소",
+    "isReRelease": false,
+    "overview": "닥터 둠의 위협에 맞서 어벤져스와 새로운 영웅들이 힘을 합친다.",
+    "status": "saved"
   }
 ]
