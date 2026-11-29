@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class UIColors {
   static const Color scaffoldBackground = Color(0xFFF8FAFC);

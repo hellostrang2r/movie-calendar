@@ -46,3 +46,5 @@ app.*.map.json
 .env
 backups/
 lib/dev_notes.md
+# Widget Preview related
+.widget_preview/
