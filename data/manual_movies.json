@@ -550,16 +550,5 @@
     "isReRelease": true,
     "overview": "",
     "status": "saved"
-  },
-  {
-    "movieCd": "manual_20261231_fatherland",
-    "movieNm": "파더랜드",
-    "openDt": "2026-12-31",
-    "genreNm": "드라마",
-    "nationAlt": "기타",
-    "director": "파벨 파블리코프스키",
-    "isReRelease": false,
-    "overview": "",
-    "status": "saved"
   }
 ]
