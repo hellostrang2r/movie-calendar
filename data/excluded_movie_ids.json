@@ -900,6 +900,18 @@
     "status": "excluded"
   },
   {
+    "movieCd": "20268451",
+    "movieNm": "유 캔 씨 에브리씽",
+    "openDt": "2026-12-09",
+    "genreNm": "다큐멘터리",
+    "nationAlt": "미국",
+    "director": "네이선 필더",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9Qd6XmchupY6LCnxACo539JOTip.jpg",
+    "overview": "실리콘밸리의 혁신적인 기업가에서 전 세계를 속인 희대의 사기꾼으로 전락한 엘리자베스 홈즈가 교도소 입소를 34일 앞두고 다큐멘터리 제작진을 집으로 초대하면서 시작된 3년간의 기록을 담은 다큐멘터리",
+    "excludedReason": "같은 날짜/제목 중복",
+    "status": "excluded"
+  },
+  {
     "movieCd": "20268502",
     "movieNm": "클리프 부스의 더 뻔뻔한 모험",
     "openDt": "2026-12-09",
@@ -936,6 +948,18 @@
     "status": "excluded"
   },
   {
+    "movieCd": "20268911",
+    "movieNm": "밤을 기다리는 사람들",
+    "openDt": "2026-12-16",
+    "genreNm": "SF,드라마",
+    "nationAlt": "한국",
+    "director": "윤유경",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yfGoJMghWRUJqTchcM2N8pKEw6N.jpg",
+    "overview": "[인져리 타임] 도시 외곽의 한적한 카페. 환각에 시달리며 약에 의존하는 아르바이트생 성수는 기묘한 행색의 손님 아빈을 만난다. 두 번의 죽음을 넘긴 뒤 특별한 힘을 갖게 된 아빈은 자신과 같은 능력자들을 지우려는 세력의 존재를 알리며 성수에게 보호를 부탁한다. [언 땅에 사과나무 심기] 탱고 음악이 흐르는 우주선에서 깨어난 코드네임 09는 생명체를 사살하라는 임무를 띠고 들어온 초짜 침입자 P와 마주한다. 작전 수행을 노리던 P에게 그는 오히려 세상과 살아남는 법을 일러주고, 끝내 사랑했던 여인을 위해 키운 사과나무의 새싹을 건네며 우주선과 함께 사라진다.",
+    "excludedReason": "같은 날짜/제목 중복",
+    "status": "excluded"
+  },
+  {
     "movieCd": "20249832",
     "movieNm": "미망교실",
     "openDt": "2026-12-23",
@@ -944,6 +968,30 @@
     "director": "서은영",
     "posterUrl": "https://image.tmdb.org/t/p/w500/5Z4n0BOLN0RfyU3t9IZtwvGgYQP.jpg",
     "overview": "평범했던 어느 오후, 한 고등학교에서 폭탄이 터졌다. 사건 이후 교실에 남겨진 것은 산산이 흩어진 기억과 끝내 풀리지 않는 소년의 죽음. \"왜 그랬대요?\" 저마다 다른 기억과 증언이 쌓일수록 사건의 진실은 점점 모호해지는데…",
+    "excludedReason": "같은 날짜/제목 중복",
+    "status": "excluded"
+  },
+  {
+    "movieCd": "20264944",
+    "movieNm": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+    "openDt": "2026-12-24",
+    "genreNm": "모험,애니메이션,코미디,가족",
+    "nationAlt": "미국",
+    "director": "존 라이스",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oXZy3zaifDN9x8Tl0qXNTTN7Uc5.jpg",
+    "overview": "눈코 뜰 ‘새’ 없는 역대급 미션! 버드 아일랜드를 지키기 위한 기상천외한 모험이 시작된다! 앵그리 히어로에서 삼남매의 아빠가 된 ‘레드’. 과학자 아내 ‘실버’가 꿈에 그리던 직장에 취직하자, ‘레드’는 난이도 최상급 육아 미션에 뛰어든다. 육아 퇴근?! 히어로 출근! 앵그리 패밀리, ‘새’상 구하기에 총출동! 하루도 조용할 ‘새’ 없던 어느 날, 정체불명의 지진이 버드 아일랜드를 뒤흔든다. 섬 전체가 무너질 수도 있다는 사실에 다시 히어로 본업으로 돌아온 ‘레드’. 이번엔 ‘실버’와 좌충우돌 삼남매까지, 온 가족이 함께 출동한다. 세상을 구하기 위한 초대형 미션에 뛰어든 앵그리 패밀리는 과연 버드 아일랜드를 무사히 지킬 수 있을까?",
+    "excludedReason": "같은 날짜/제목 중복",
+    "status": "excluded"
+  },
+  {
+    "movieCd": "20267725",
+    "movieNm": "신병 더 무비: 군병원에 귀신이 산다",
+    "openDt": "2026-12-30",
+    "genreNm": "코미디,공포",
+    "nationAlt": "한국",
+    "director": "민진기",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/duHvFkAzBV4TgsYIgk6p83UgZjR.jpg",
+    "overview": "예상치 못한 사고로 달콤한 휴식을 꿈꾸며 군병원에 입원한 신병즈. 하지만 그들을 기다린 건 천국이 아닌, 또 다른 지옥이었다. 밤마다 벌어지는 기괴한 사건들과 정체를 알 수 없는 의문의 환자까지 설명할 수 없는 사건들에 휘말린 신병즈는 군병원이 숨기고 있던 비밀을 마주하게 되는데...",
     "excludedReason": "같은 날짜/제목 중복",
     "status": "excluded"
   },
