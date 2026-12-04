@@ -960,6 +960,18 @@
     "status": "excluded"
   },
   {
+    "movieCd": "manual_20261216_avengersdoomsday",
+    "movieNm": "어벤져스: 둠스데이",
+    "openDt": "2026-12-16",
+    "genreNm": "액션,모험,SF",
+    "nationAlt": "미국",
+    "director": "안소니 루소,조 루소",
+    "posterUrl": "https://thumb.mt.co.kr/cdn-cgi/image/w%3D600%2Ch%3D600%2Cf%3Dauto%2Cfit%3Dcrop%2Cg%3Dface/21/2025/12/2025122411237272758_1.jpg",
+    "overview": "닥터 둠의 위협에 맞서 어벤져스와 새로운 영웅들이 힘을 합친다.",
+    "excludedReason": "같은 날짜/제목 중복",
+    "status": "excluded"
+  },
+  {
     "movieCd": "20249832",
     "movieNm": "미망교실",
     "openDt": "2026-12-23",
@@ -968,6 +980,18 @@
     "director": "서은영",
     "posterUrl": "https://image.tmdb.org/t/p/w500/5Z4n0BOLN0RfyU3t9IZtwvGgYQP.jpg",
     "overview": "평범했던 어느 오후, 한 고등학교에서 폭탄이 터졌다. 사건 이후 교실에 남겨진 것은 산산이 흩어진 기억과 끝내 풀리지 않는 소년의 죽음. \"왜 그랬대요?\" 저마다 다른 기억과 증언이 쌓일수록 사건의 진실은 점점 모호해지는데…",
+    "excludedReason": "같은 날짜/제목 중복",
+    "status": "excluded"
+  },
+  {
+    "movieCd": "20259280",
+    "movieNm": "지우러 가는 길",
+    "openDt": "2026-12-23",
+    "genreNm": "드라마",
+    "nationAlt": "한국",
+    "director": "유재인",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/AYcXYulGwfrp1uY2zxP7KXwL8q.jpg",
+    "overview": "담임선생님과 비밀 연애, 그리고 임신. 잠적해버린 선생님을 되찾기 위해 여고생 윤지는 임신중단을 결심한다. 불법 낙태약을 구매하기 위해 윤지는 학교를 떠나고, 경선은 모아둔 돈이 사라진 걸 알고 윤지의 뒤를 쫓는다.",
     "excludedReason": "같은 날짜/제목 중복",
     "status": "excluded"
   },

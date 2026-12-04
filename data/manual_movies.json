@@ -454,18 +454,6 @@
     "posterUrl": "https://image.tmdb.org/t/p/w500/yfGoJMghWRUJqTchcM2N8pKEw6N.jpg"
   },
   {
-    "movieCd": "manual_20261216_avengersdoomsday",
-    "movieNm": "어벤져스: 둠스데이",
-    "openDt": "2026-12-16",
-    "genreNm": "액션,모험,SF",
-    "nationAlt": "미국",
-    "director": "안소니 루소,조 루소",
-    "isReRelease": false,
-    "overview": "닥터 둠의 위협에 맞서 어벤져스와 새로운 영웅들이 힘을 합친다.",
-    "status": "saved",
-    "posterUrl": "https://thumb.mt.co.kr/cdn-cgi/image/w%3D600%2Ch%3D600%2Cf%3Dauto%2Cfit%3Dcrop%2Cg%3Dface/21/2025/12/2025122411237272758_1.jpg"
-  },
-  {
     "movieCd": "manual_20261223_drivemycar",
     "movieNm": "드라이브 마이 카",
     "openDt": "2026-12-23",
